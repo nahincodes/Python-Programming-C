@@ -1,4 +1,7 @@
 
+from xml.dom.minidom import Text
+
+
 text = '''The ASUS Googlebook 14 (CX9406CAA) starts at a price of $1,299.99.
 
 Retail Availability & Offers
@@ -27,3 +30,6 @@ print("-" * 60)
 print("LONGEST LINE:")
 print(longest_line)
 print("=" * 60)
+# Text stats: for a multi-line string
+# print number of characters, words, lines, uppercase version,
+# and the longest line — all formatted in one aligned report.
